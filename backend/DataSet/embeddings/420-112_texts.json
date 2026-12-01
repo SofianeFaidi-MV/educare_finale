@@ -1,0 +1,245 @@
+[
+  {
+    "text": "Plan du cours par semaines\n\nVoici une progression logique du cours, facile à adapter selon ton calendrier réel. Cette section donne aux étudiants une vue claire du parcours à suivre.\n\nStructure HTML\n\nDécouvrir le squelette d’un fichier HTML, les métadonnées, le titre et le rôle du body.\n\nStructuration du texte\n\nUtiliser les titres, paragraphes, balises d’emphase et retours de ligne pour organiser le contenu.\n\nLiens hypertextes\n\nCréer des liens internes, externes et des ancres pour naviguer dans un site ou une page.\n\nCSS de base\n\nÉcrire des styles, comprendre les sélecteurs et modifier l’apparence globale d’une page.\n\nTableaux\n\nPrésenter des données dans des rangées et colonnes et ajouter une mise en forme CSS simple.\n\nFormulaires\n\nCréer des champs de saisie, des listes déroulantes, des cases à cocher et des boutons.\n\nIntroduction à JavaScript",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#plan-cours",
+      "title": "Plan Cours",
+      "type": "web"
+    }
+  },
+  {
+    "text": "et colonnes et ajouter une mise en forme CSS simple.\n\nFormulaires\n\nCréer des champs de saisie, des listes déroulantes, des cases à cocher et des boutons.\n\nIntroduction à JavaScript\n\nComprendre le rôle du langage et écrire les premiers scripts interactifs.\n\nVariables et constantes\n\nDéclarer des données, récupérer une saisie utilisateur et utiliser des opérateurs.\n\nConditions\n\nPrendre des décisions avec if, else if, else et switch.\n\nBoucles\n\nRépéter des instructions avec for, while, do...while, for...of et for...in.\n\nDOM et fonctions\n\nComprendre le modèle objet du document, créer des fonctions et manipuler des objets.\n\nProjet intégrateur\n\nConstruire une page complète combinant HTML, CSS et JavaScript.",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#plan-cours",
+      "title": "Plan Cours",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Révision finale\n\nCréer la structure complète d’une page HTML.\n\nUtiliser les balises de texte, les liens, les tableaux et les formulaires.\n\nÉcrire des styles CSS avec sélecteurs, couleurs, polices, espacements et responsive design.\n\nDéclarer des variables, manipuler des chaînes, utiliser des conditions et des boucles en JavaScript.\n\nCréer des fonctions, comprendre les objets et manipuler le DOM.",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#revision-finale",
+      "title": "Revision Finale",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Structure de base d’un fichier HTML\n\nLe squelette minimal\n\nUn document HTML commence par la déclaration du type de document, suivie de la balise racine <html> . La section <head> contient les métadonnées, tandis que <body> contient le contenu visible.\n\nCODE:\n\n<html>\n\nCODE:\n\n<head>\n\nCODE:\n\n<body>\n\nEXEMPLE DE CODE:\n\n<!DOCTYPE html>\n\n<html lang=\"fr\">\n\n<head>\n\n<meta charset=\"UTF-8\">\n\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n<title>Ma première page</title>\n\n</head>\n\n<body>\n\n<h1>Bonjour !</h1>\n\n<p>Bienvenue dans le cours de création de sites Web.</p>\n\n</body>\n\n</html>\n\nCODE:\n\n<!DOCTYPE html>\n\n<html lang=\"fr\">\n\n<head>\n\n<meta charset=\"UTF-8\">\n\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n<title>Ma première page</title>\n\n</head>\n\n<body>\n\n<h1>Bonjour !</h1>\n\n<p>Bienvenue dans le cours de création de sites Web.</p>\n\n</body>\n\n</html>\n\nCODE:",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#structure-html",
+      "title": "Structure Html",
+      "type": "web"
+    }
+  },
+  {
+    "text": "-width, initial-scale=1.0\">\n\n<title>Ma première page</title>\n\n</head>\n\n<body>\n\n<h1>Bonjour !</h1>\n\n<p>Bienvenue dans le cours de création de sites Web.</p>\n\n</body>\n\n</html>\n\nCODE:\n\nindex.html",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#structure-html",
+      "title": "Structure Html",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Structuration du texte\n\nOrganiser les contenus\n\nEXEMPLE DE CODE:\n\n<h1>Cours de création Web</h1>\n\n<h2>Chapitre 1 : HTML</h2>\n\n<p>Le HTML sert à structurer une page Web.</p>\n\n<p>On peut mettre un mot en <strong>évidence</strong> ou en <em>emphase</em>.</p>\n\n<p>Première ligne<br>Deuxième ligne</p>\n\nCODE:\n\n<h1>Cours de création Web</h1>\n\n<h2>Chapitre 1 : HTML</h2>\n\n<p>Le HTML sert à structurer une page Web.</p>\n\n<p>On peut mettre un mot en <strong>évidence</strong> ou en <em>emphase</em>.</p>\n\n<p>Première ligne<br>Deuxième ligne</p>",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#texte-html",
+      "title": "Texte Html",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Les liens hypertextes\n\nRelier les pages et les sections\n\nEXEMPLE DE CODE:\n\n<a href=\"page2.html\">Aller à la page 2</a>\n\n<a href=\"https://www.example.com\" target=\"_blank\">Visiter Example</a>\n\n<a href=\"#section1\">Aller à la section 1</a>\n\n<a href=\"mailto:prof@example.com\">Envoyer un courriel</a>\n\nCODE:\n\n<a href=\"page2.html\">Aller à la page 2</a>\n\n<a href=\"https://www.example.com\" target=\"_blank\">Visiter Example</a>\n\n<a href=\"#section1\">Aller à la section 1</a>\n\n<a href=\"mailto:prof@example.com\">Envoyer un courriel</a>",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#liens-html",
+      "title": "Liens Html",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Les tableaux\n\nPrésenter des données\n\nEXEMPLE DE CODE:\n\n<table>\n\n<thead>\n\n<tr>\n\n<th>Nom de l’évaluation</th>\n\n<th>Pondération</th>\n\n<th>Date</th>\n\n</tr>\n\n</thead>\n\n<tbody>\n\n<tr>\n\n<td>Laboratoire 1</td>\n\n<td>10 %</td>\n\n<td>Semaine 5</td>\n\n</tr>\n\n</tbody>\n\n</table>\n\nCODE:\n\n<table>\n\n<thead>\n\n<tr>\n\n<th>Nom de l’évaluation</th>\n\n<th>Pondération</th>\n\n<th>Date</th>\n\n</tr>\n\n</thead>\n\n<tbody>\n\n<tr>\n\n<td>Laboratoire 1</td>\n\n<td>10 %</td>\n\n<td>Semaine 5</td>\n\n</tr>\n\n</tbody>\n\n</table>\n\nEXEMPLE DE CODE:\n\ntable {\n\nwidth: 100%;\n\nborder-collapse: collapse;\n\nth, td {\n\nborder: 1px solid #4a5568;\n\npadding: 10px;\n\nth {\n\nbackground-color: #1f2937;\n\nCODE:\n\ntable {\n\nwidth: 100%;\n\nborder-collapse: collapse;\n\nth, td {\n\nborder: 1px solid #4a5568;\n\npadding: 10px;\n\nth {\n\nbackground-color: #1f2937;",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#tableaux-html",
+      "title": "Tableaux Html",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Nos premiers pas avec CSS\n\nHabiller le squelette HTML\n\nCSS sert à transformer une page brute en interface visuelle agréable. On peut écrire les styles en inline, en interne ou dans un fichier externe. La méthode recommandée est le fichier externe.\n\nEXEMPLE DE CODE:\n\n<head>\n\n<link rel=\"stylesheet\" href=\"style.css\">\n\n</head>\n\nCODE:\n\n<head>\n\n<link rel=\"stylesheet\" href=\"style.css\">\n\n</head>\n\nEXEMPLE DE CODE:\n\np {\n\ncolor: white;\n\nbackground-color: #203040;\n\npadding: 12px;\n\nborder: 1px solid #4da3ff;\n\nmargin: 16px 0;\n\nCODE:\n\np {\n\ncolor: white;\n\nbackground-color: #203040;\n\npadding: 12px;\n\nborder: 1px solid #4da3ff;\n\nmargin: 16px 0;\n\nEXEMPLE DE CODE:\n\n* {\n\nbox-sizing: border-box;\n\nh1 {\n\ncolor: #7cc4ff;\n\n.important {\n\nbackground-color: #1f2b40;\n\n#entete {\n\nborder-bottom: 2px solid #4da3ff;\n\nCODE:\n\n* {\n\nbox-sizing: border-box;\n\nh1 {\n\ncolor: #7cc4ff;\n\n.important {\n\nbackground-color: #1f2b40;",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#css-intro",
+      "title": "Css Intro",
+      "type": "web"
+    }
+  },
+  {
+    "text": "nt {\n\nbackground-color: #1f2b40;\n\n#entete {\n\nborder-bottom: 2px solid #4da3ff;\n\nCODE:\n\n* {\n\nbox-sizing: border-box;\n\nh1 {\n\ncolor: #7cc4ff;\n\n.important {\n\nbackground-color: #1f2b40;\n\n#entete {\n\nborder-bottom: 2px solid #4da3ff;",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#css-intro",
+      "title": "Css Intro",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Polices de caractères et styles\n\nSoigner la lecture\n\nEXEMPLE DE CODE:\n\nbody {\n\nfont-family: Arial, Helvetica, sans-serif;\n\nfont-size: 16px;\n\nline-height: 1.6;\n\nh1 {\n\nfont-weight: bold;\n\ntext-align: center;\n\np {\n\nfont-style: normal;\n\nCODE:\n\nbody {\n\nfont-family: Arial, Helvetica, sans-serif;\n\nfont-size: 16px;\n\nline-height: 1.6;\n\nh1 {\n\nfont-weight: bold;\n\ntext-align: center;\n\np {\n\nfont-style: normal;\n\nCODE:\n\nfont-family\n\nCODE:\n\nfont-size\n\nCODE:\n\nfont-weight\n\nCODE:\n\nfont-style\n\nCODE:\n\ntext-align",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#styles-polices",
+      "title": "Styles Polices",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Les couleurs et les images de fond\n\nCréer une ambiance visuelle cohérente\n\nEXEMPLE DE CODE:\n\nbody {\n\ncolor: #f8fafc;\n\nbackground-color: #0f172a;\n\nh1 {\n\ncolor: #60a5fa;\n\nCODE:\n\nbody {\n\ncolor: #f8fafc;\n\nbackground-color: #0f172a;\n\nh1 {\n\ncolor: #60a5fa;\n\nEXEMPLE DE CODE:\n\nbody {\n\nbackground-image: url(\"images/fond.jpg\");\n\nbackground-repeat: no-repeat;\n\nbackground-size: cover;\n\nbackground-position: center;\n\nCODE:\n\nbody {\n\nbackground-image: url(\"images/fond.jpg\");\n\nbackground-repeat: no-repeat;\n\nbackground-size: cover;\n\nbackground-position: center;\n\nEXEMPLE DE CODE:\n\n.carte {\n\nbackground-color: rgba(0, 0, 0, 0.65);\n\ncolor: white;\n\npadding: 20px;\n\nborder-radius: 12px;\n\nCODE:\n\n.carte {\n\nbackground-color: rgba(0, 0, 0, 0.65);\n\ncolor: white;\n\npadding: 20px;\n\nborder-radius: 12px;",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#couleurs-fonds",
+      "title": "Couleurs Fonds",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Audio et vidéo HTML5\n\nIntégrer du multimédia\n\nEXEMPLE DE CODE:\n\n<audio controls>\n\n<source src=\"sons/intro.mp3\" type=\"audio/mpeg\">\n\nVotre navigateur ne supporte pas l’élément audio.\n\n</audio>\n\nCODE:\n\n<audio controls>\n\n<source src=\"sons/intro.mp3\" type=\"audio/mpeg\">\n\nVotre navigateur ne supporte pas l’élément audio.\n\n</audio>\n\nEXEMPLE DE CODE:\n\n<video controls width=\"640\" poster=\"images/apercu.jpg\">\n\n<source src=\"videos/demo.mp4\" type=\"video/mp4\">\n\nVotre navigateur ne supporte pas l’élément vidéo.\n\n</video>\n\nCODE:\n\n<video controls width=\"640\" poster=\"images/apercu.jpg\">\n\n<source src=\"videos/demo.mp4\" type=\"video/mp4\">\n\nVotre navigateur ne supporte pas l’élément vidéo.\n\n</video>",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#audio-video",
+      "title": "Audio Video",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Les formulaires\n\nCréer une interface de saisie\n\nEXEMPLE DE CODE:\n\n<form action=\"traitement.php\" method=\"post\" name=\"contact\">\n\n<label for=\"nom\">Nom</label>\n\n<input id=\"nom\" name=\"nom\" type=\"text\" required>\n\n<label for=\"email\">Courriel</label>\n\n<input id=\"email\" name=\"email\" type=\"email\">\n\n<label for=\"programme\">Programme</label>\n\n<select id=\"programme\" name=\"programme\">\n\n<option>Informatique</option>\n\n<option>Réseautique</option>\n\n</select>\n\n<label for=\"message\">Message</label>\n\n<textarea id=\"message\" name=\"message\" rows=\"5\"></textarea>\n\n<button type=\"submit\">Envoyer</button>\n\n</form>\n\nCODE:\n\n<form action=\"traitement.php\" method=\"post\" name=\"contact\">\n\n<label for=\"nom\">Nom</label>\n\n<input id=\"nom\" name=\"nom\" type=\"text\" required>\n\n<label for=\"email\">Courriel</label>\n\n<input id=\"email\" name=\"email\" type=\"email\">\n\n<label for=\"programme\">Programme</label>",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#formulaires",
+      "title": "Formulaires",
+      "type": "web"
+    }
+  },
+  {
+    "text": "abel>\n\n<input id=\"nom\" name=\"nom\" type=\"text\" required>\n\n<label for=\"email\">Courriel</label>\n\n<input id=\"email\" name=\"email\" type=\"email\">\n\n<label for=\"programme\">Programme</label>\n\n<select id=\"programme\" name=\"programme\">\n\n<option>Informatique</option>\n\n<option>Réseautique</option>\n\n</select>\n\n<label for=\"message\">Message</label>\n\n<textarea id=\"message\" name=\"message\" rows=\"5\"></textarea>\n\n<button type=\"submit\">Envoyer</button>\n\n</form>\n\nEXEMPLE DE CODE:\n\nform {\n\nmax-width: 600px;\n\nlabel {\n\ndisplay: block;\n\nmargin-top: 12px;\n\ninput, select, textarea {\n\nwidth: 100%;\n\npadding: 10px;\n\nmargin-top: 6px;\n\nborder-radius: 8px;\n\nborder: 1px solid #475569;\n\nCODE:\n\nform {\n\nmax-width: 600px;\n\nlabel {\n\ndisplay: block;\n\nmargin-top: 12px;\n\ninput, select, textarea {\n\nwidth: 100%;\n\npadding: 10px;\n\nmargin-top: 6px;\n\nborder-radius: 8px;\n\nborder: 1px solid #475569;",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#formulaires",
+      "title": "Formulaires",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Réactivité\n\nAdapter la page à tous les écrans\n\nEXEMPLE DE CODE:\n\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\nCODE:\n\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\nEXEMPLE DE CODE:\n\n.conteneur {\n\ndisplay: flex;\n\nflex-wrap: wrap;\n\ngap: 16px;\n\n.bloc {\n\nflex: 1 1 280px;\n\npadding: 20px;\n\nbackground-color: #1e293b;\n\nCODE:\n\n.conteneur {\n\ndisplay: flex;\n\nflex-wrap: wrap;\n\ngap: 16px;\n\n.bloc {\n\nflex: 1 1 280px;\n\npadding: 20px;\n\nbackground-color: #1e293b;\n\nEXEMPLE DE CODE:\n\n@media (max-width: 768px) {\n\n.menu {\n\nflex-direction: column;\n\n.contenu {\n\npadding: 12px;\n\nCODE:\n\n@media (max-width: 768px) {\n\n.menu {\n\nflex-direction: column;\n\n.contenu {\n\npadding: 12px;",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#reactivite",
+      "title": "Reactivite",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Introduction à JavaScript\n\nLe langage de l’interactivité\n\nEXEMPLE DE CODE:\n\n<script>\n\nalert(\"Bonjour !\");\n\nconsole.log(\"Le script est bien exécuté.\");\n\n</script>\n\nCODE:\n\n<script>\n\nalert(\"Bonjour !\");\n\nconsole.log(\"Le script est bien exécuté.\");\n\n</script>\n\nEXEMPLE DE CODE:\n\n<script src=\"script.js\"></script>\n\nCODE:\n\n<script src=\"script.js\"></script>",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#js-intro",
+      "title": "Js Intro",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Variables et constantes\n\nStocker des valeurs\n\nEXEMPLE DE CODE:\n\nlet nom = \"Sofiane\";\n\nlet age = 19;\n\nconst cours = \"420-112\";\n\nalert(\"Bonjour \" + nom);\n\nlet ville = prompt(\"Dans quelle ville habites-tu ?\");\n\nconsole.log(ville);\n\nCODE:\n\nlet nom = \"Sofiane\";\n\nlet age = 19;\n\nconst cours = \"420-112\";\n\nalert(\"Bonjour \" + nom);\n\nlet ville = prompt(\"Dans quelle ville habites-tu ?\");\n\nconsole.log(ville);\n\nEXEMPLE DE CODE:\n\nlet a = 10;\n\nlet b = \"10\";\n\nconsole.log(a == b);   // true\n\nconsole.log(a === b);  // false\n\nconsole.log(a != b);   // false\n\nconsole.log(a !== b);  // true\n\nconsole.log(a > 5);    // true\n\nCODE:\n\nlet a = 10;\n\nlet b = \"10\";\n\nconsole.log(a == b);   // true\n\nconsole.log(a === b);  // false\n\nconsole.log(a != b);   // false\n\nconsole.log(a !== b);  // true\n\nconsole.log(a > 5);    // true\n\nCODE:\n\n===",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#variables-constantes",
+      "title": "Variables Constantes",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Méthodes sur les chaînes, fonctions mathématiques et dates\n\nEXEMPLE DE CODE:\n\nlet texte = \"Développement Web\";\n\nlet prenom = \"Sofiane\";\n\nconsole.log(texte.length);\n\nconsole.log(texte.toUpperCase());\n\nconsole.log(texte.toLowerCase());\n\nconsole.log(texte.includes(\"Web\"));\n\nconsole.log(texte.substring(0, 13));\n\nconsole.log(\"Bonjour \" + prenom);\n\nCODE:\n\nlet texte = \"Développement Web\";\n\nlet prenom = \"Sofiane\";\n\nconsole.log(texte.length);\n\nconsole.log(texte.toUpperCase());\n\nconsole.log(texte.toLowerCase());\n\nconsole.log(texte.includes(\"Web\"));\n\nconsole.log(texte.substring(0, 13));\n\nconsole.log(\"Bonjour \" + prenom);\n\nEXEMPLE DE CODE:\n\nconsole.log(Math.round(4.6));\n\nconsole.log(Math.floor(4.6));\n\nconsole.log(Math.ceil(4.1));\n\nconsole.log(Math.max(5, 12, 8));\n\nconsole.log(Math.random());\n\nCODE:\n\nconsole.log(Math.round(4.6));\n\nconsole.log(Math.floor(4.6));\n\nconsole.log(Math.ceil(4.1));",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#chaines-math-dates",
+      "title": "Chaines Math Dates",
+      "type": "web"
+    }
+  },
+  {
+    "text": "g(Math.ceil(4.1));\n\nconsole.log(Math.max(5, 12, 8));\n\nconsole.log(Math.random());\n\nCODE:\n\nconsole.log(Math.round(4.6));\n\nconsole.log(Math.floor(4.6));\n\nconsole.log(Math.ceil(4.1));\n\nconsole.log(Math.max(5, 12, 8));\n\nconsole.log(Math.random());\n\nEXEMPLE DE CODE:\n\nlet maintenant = new Date();\n\nconsole.log(maintenant.getFullYear());\n\nconsole.log(maintenant.getMonth() + 1);\n\nconsole.log(maintenant.getDate());\n\nconsole.log(maintenant.getDay());\n\nCODE:\n\nlet maintenant = new Date();\n\nconsole.log(maintenant.getFullYear());\n\nconsole.log(maintenant.getMonth() + 1);\n\nconsole.log(maintenant.getDate());\n\nconsole.log(maintenant.getDay());",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#chaines-math-dates",
+      "title": "Chaines Math Dates",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Structures de contrôle conditionnelles\n\nEXEMPLE DE CODE:\n\nlet temperature = 28;\n\nif (temperature > 25) {\n\nconsole.log(\"Il fait chaud.\");\n\nCODE:\n\nlet temperature = 28;\n\nif (temperature > 25) {\n\nconsole.log(\"Il fait chaud.\");\n\nEXEMPLE DE CODE:\n\nlet note = 78;\n\nif (note >= 90) {\n\nconsole.log(\"Excellent\");\n\n} else if (note >= 60) {\n\nconsole.log(\"Réussi\");\n\n} else {\n\nconsole.log(\"Échec\");\n\nCODE:\n\nlet note = 78;\n\nif (note >= 90) {\n\nconsole.log(\"Excellent\");\n\n} else if (note >= 60) {\n\nconsole.log(\"Réussi\");\n\n} else {\n\nconsole.log(\"Échec\");\n\nEXEMPLE DE CODE:\n\nlet choix = \"A\";\n\nswitch (choix) {\n\ncase \"A\":\n\nconsole.log(\"Option A\");\n\nbreak;\n\ncase \"B\":\n\nconsole.log(\"Option B\");\n\nbreak;\n\ndefault:\n\nconsole.log(\"Option inconnue\");\n\nCODE:\n\nlet choix = \"A\";\n\nswitch (choix) {\n\ncase \"A\":\n\nconsole.log(\"Option A\");\n\nbreak;\n\ncase \"B\":\n\nconsole.log(\"Option B\");\n\nbreak;\n\ndefault:",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#conditions-js",
+      "title": "Conditions Js",
+      "type": "web"
+    }
+  },
+  {
+    "text": "ult:\n\nconsole.log(\"Option inconnue\");\n\nCODE:\n\nlet choix = \"A\";\n\nswitch (choix) {\n\ncase \"A\":\n\nconsole.log(\"Option A\");\n\nbreak;\n\ncase \"B\":\n\nconsole.log(\"Option B\");\n\nbreak;\n\ndefault:\n\nconsole.log(\"Option inconnue\");",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#conditions-js",
+      "title": "Conditions Js",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Structures de répétition\n\nEXEMPLE DE CODE:\n\nfor (let i = 1; i <= 5; i++) {\n\nconsole.log(\"Bienvenue dans le cours Développement Web II\");\n\nCODE:\n\nfor (let i = 1; i <= 5; i++) {\n\nconsole.log(\"Bienvenue dans le cours Développement Web II\");\n\nEXEMPLE DE CODE:\n\nlet compteur = 0;\n\nwhile (compteur < 3) {\n\nconsole.log(\"Compteur : \" + compteur);\n\ncompteur++;\n\nCODE:\n\nlet compteur = 0;\n\nwhile (compteur < 3) {\n\nconsole.log(\"Compteur : \" + compteur);\n\ncompteur++;\n\nEXEMPLE DE CODE:\n\nlet technologies = [\"HTML\", \"CSS\", \"JavaScript\"];\n\nfor (let techno of technologies) {\n\nconsole.log(techno);\n\nCODE:\n\nlet technologies = [\"HTML\", \"CSS\", \"JavaScript\"];\n\nfor (let techno of technologies) {\n\nconsole.log(techno);\n\nEXEMPLE DE CODE:\n\nlet etudiant = { nom: \"Ali\", session: 1, groupe: \"A\" };\n\nfor (let cle in etudiant) {\n\nconsole.log(cle + \" : \" + etudiant[cle]);\n\nCODE:",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#boucles-js",
+      "title": "Boucles Js",
+      "type": "web"
+    }
+  },
+  {
+    "text": "s) {\n\nconsole.log(techno);\n\nEXEMPLE DE CODE:\n\nlet etudiant = { nom: \"Ali\", session: 1, groupe: \"A\" };\n\nfor (let cle in etudiant) {\n\nconsole.log(cle + \" : \" + etudiant[cle]);\n\nCODE:\n\nlet etudiant = { nom: \"Ali\", session: 1, groupe: \"A\" };\n\nfor (let cle in etudiant) {\n\nconsole.log(cle + \" : \" + etudiant[cle]);",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#boucles-js",
+      "title": "Boucles Js",
+      "type": "web"
+    }
+  },
+  {
+    "text": "Le modèle DOM, les fonctions et les objets\n\nEXEMPLE DE CODE:\n\nfunction saluer(nom) {\n\nreturn \"Bonjour \" + nom;\n\nlet message = saluer(\"Marie\");\n\nconsole.log(message);\n\nCODE:\n\nfunction saluer(nom) {\n\nreturn \"Bonjour \" + nom;\n\nlet message = saluer(\"Marie\");\n\nconsole.log(message);\n\nEXEMPLE DE CODE:\n\nlet etudiant = {\n\nnom: \"Ali\",\n\nprogramme: \"Informatique\",\n\nsession: 1\n\nconsole.log(etudiant.nom);\n\nconsole.log(etudiant.session);\n\nCODE:\n\nlet etudiant = {\n\nnom: \"Ali\",\n\nprogramme: \"Informatique\",\n\nsession: 1\n\nconsole.log(etudiant.nom);\n\nconsole.log(etudiant.session);\n\nEXEMPLE DE CODE:\n\ndocument.write(\"Texte affiché dans la page\");\n\nCODE:\n\ndocument.write(\"Texte affiché dans la page\");\n\nCODE:\n\ndocument.write()",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#dom-fonctions-objets",
+      "title": "Dom Fonctions Objets",
+      "type": "web"
+    }
+  },
+  {
+    "text": "JavaScript et le DOM\n\nEXEMPLE DE CODE:\n\n<h1 id=\"titre\">Titre initial</h1>\n\n<button onclick=\"changerTitre()\">Changer le titre</button>\n\n<script>\n\nfunction changerTitre() {\n\ndocument.getElementById(\"titre\").textContent = \"Titre modifié\";\n\n</script>\n\nCODE:\n\n<h1 id=\"titre\">Titre initial</h1>\n\n<button onclick=\"changerTitre()\">Changer le titre</button>\n\n<script>\n\nfunction changerTitre() {\n\ndocument.getElementById(\"titre\").textContent = \"Titre modifié\";\n\n</script>\n\nEXEMPLE DE CODE:\n\n<input id=\"nom\" type=\"text\" placeholder=\"Votre nom\">\n\n<button id=\"btn\">Afficher</button>\n\n<p id=\"resultat\"></p>\n\n<script>\n\ndocument.getElementById(\"btn\").addEventListener(\"click\", function () {\n\nconst valeur = document.getElementById(\"nom\").value;\n\ndocument.getElementById(\"resultat\").innerHTML = \"Bonjour <strong>\" + valeur + \"</strong>\";\n\n});\n\n</script>\n\nCODE:\n\n<input id=\"nom\" type=\"text\" placeholder=\"Votre nom\">",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#javascript-dom",
+      "title": "Javascript Dom",
+      "type": "web"
+    }
+  },
+  {
+    "text": "om\").value;\n\ndocument.getElementById(\"resultat\").innerHTML = \"Bonjour <strong>\" + valeur + \"</strong>\";\n\n});\n\n</script>\n\nCODE:\n\n<input id=\"nom\" type=\"text\" placeholder=\"Votre nom\">\n\n<button id=\"btn\">Afficher</button>\n\n<p id=\"resultat\"></p>\n\n<script>\n\ndocument.getElementById(\"btn\").addEventListener(\"click\", function () {\n\nconst valeur = document.getElementById(\"nom\").value;\n\ndocument.getElementById(\"resultat\").innerHTML = \"Bonjour <strong>\" + valeur + \"</strong>\";\n\n});\n\n</script>\n\nCODE:\n\ntextContent\n\nCODE:\n\ninnerHTML",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#javascript-dom",
+      "title": "Javascript Dom",
+      "type": "web"
+    }
+  }
+]

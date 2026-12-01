@@ -1,0 +1,102 @@
+[
+  {
+    "text": "Exercices guidés\n\nExercice 1 — Liens externes\n\nEXEMPLE DE CODE:\n\n<a href=\"https://www.example.com\" target=\"_blank\">Visitez Example</a>\n\nCODE:\n\n<a href=\"https://www.example.com\" target=\"_blank\">Visitez Example</a>\n\nExercice 2 — Liens internes\n\nEXEMPLE DE CODE:\n\n<a href=\"#section1\">Aller à la section 1</a>\n\n<h2 id=\"section1\">Section 1</h2>\n\nCODE:\n\n<a href=\"#section1\">Aller à la section 1</a>\n\n<h2 id=\"section1\">Section 1</h2>\n\nExercice 3 — Lien courriel\n\nEXEMPLE DE CODE:\n\n<a href=\"mailto:example@example.com\">Envoyer un e-mail</a>\n\nCODE:\n\n<a href=\"mailto:example@example.com\">Envoyer un e-mail</a>\n\nExercice 4 — Boucle JavaScript\n\nEXEMPLE DE CODE:\n\nfor (let i = 0; i < 5; i++) {\n\nconsole.log(\"Bienvenue dans le cours de Développement Web II\");\n\nCODE:\n\nfor (let i = 0; i < 5; i++) {\n\nconsole.log(\"Bienvenue dans le cours de Développement Web II\");\n\nExercice 5 — Formulaire\n\nConstruit un formulaire avec un nom, un courriel, un message, un choix de programme et un bouton d’envoi.",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#exercices-guides",
+      "title": "Exercices Guides",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  },
+  {
+    "text": "Mini-projets\n\nProjet 1 — Portfolio étudiant\n\nCréer une page personnelle avec photo, biographie, compétences, projets et section contact.\n\nProjet 2 — Page de restaurant\n\nConcevoir un site vitrine avec galerie, menu, couleurs harmonieuses et formulaire de réservation.\n\nProjet 3 — Quiz interactif\n\nEXEMPLE DE CODE:\n\nconst questions = [\n\n{ question: \"HTML signifie ?\", reponse: \"HyperText Markup Language\" },\n\n{ question: \"CSS sert à ?\", reponse: \"Mettre en forme\" },\n\n{ question: \"JavaScript sert à ?\", reponse: \"Rendre le site interactif\" }\n\nCODE:\n\nconst questions = [\n\n{ question: \"HTML signifie ?\", reponse: \"HyperText Markup Language\" },\n\n{ question: \"CSS sert à ?\", reponse: \"Mettre en forme\" },\n\n{ question: \"JavaScript sert à ?\", reponse: \"Rendre le site interactif\" }\n\nProjet 4 — Formulaire validé par JavaScript\n\nAjouter une validation simple : nom obligatoire, courriel valide, message non vide.",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#mini-projets",
+      "title": "Mini Projets",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  },
+  {
+    "text": "Quiz rapide interactif\n\nTeste tes connaissances\n\n1. HTML signifie :\n\n2. CSS sert principalement à :\n\n3. Quelle méthode permet d’obtenir un élément par son identifiant ?",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#quiz-rapide",
+      "title": "Quiz Rapide",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  },
+  {
+    "text": "Travaux et évaluations\n\nVue d’ensemble\n\nCette section regroupe les principaux travaux du cours : un examen intra,\n\ndes exercices JavaScript sur les boucles et les tableaux, un travail de gestion\n\ndes étudiants, ainsi que deux travaux pratiques.\n\nExamen intra\n\nHTML, CSS, balises, liens, tableaux, images, audio/vidéo et questions théoriques.\n\nGestion des étudiants\n\nTableaux d’objets, tri, suppression, groupes, statistiques et affichage dynamique.\n\nTravail 01\n\nBoucles for, for...of, for...in, while, do...while, break et continue.\n\nTravail 02\n\nSomme d’un tableau, maximum, répétitions et recherche dans une chaîne.\n\nTravail pratique 1\n\nPage complète avec polices, tableaux, liens, image de fond, audio et vidéo.\n\nTravail pratique 02\n\nConnexion avec localStorage, redirection et gestion des pays par continent.",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#travaux-evaluations",
+      "title": "Travaux Evaluations",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  },
+  {
+    "text": "Examen intra\n\nContenu évalué\n\nbalises HTML, commentaires, titres, citations et listes\n\nliens absolus, ancres, images, tableaux, audio et vidéo\n\npropriétés CSS, sélecteurs, polices et positionnement\n\nquestions théoriques et questions à réponse courte",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#examen-intra",
+      "title": "Examen Intra",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  },
+  {
+    "text": "Gestion des étudiants\n\nObjectif\n\nRéaliser une application JavaScript de gestion d’étudiants avec des objets,\n\ndes groupes, des statistiques, des opérations de tri et de suppression.\n\nFonctionnalités attendues\n\najouter un étudiant\n\nsupprimer un étudiant\n\ntrier les étudiants\n\nafficher les étudiants par groupe\n\ncalculer des statistiques globales\n\nEXEMPLE DE CODE:\n\nconst etudiants = [\n\n{ nom: \"Ali\", age: 19, groupe: \"A\", note: 82 },\n\n{ nom: \"Sara\", age: 20, groupe: \"B\", note: 91 }\n\nconst moyenne =\n\netudiants.reduce((somme, e) => somme + e.note, 0) / etudiants.length;\n\nconsole.log(\"Moyenne :\", moyenne);\n\nCODE:\n\nconst etudiants = [\n\n{ nom: \"Ali\", age: 19, groupe: \"A\", note: 82 },\n\n{ nom: \"Sara\", age: 20, groupe: \"B\", note: 91 }\n\nconst moyenne =\n\netudiants.reduce((somme, e) => somme + e.note, 0) / etudiants.length;\n\nconsole.log(\"Moyenne :\", moyenne);",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#gestion-etudiants",
+      "title": "Gestion Etudiants",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  },
+  {
+    "text": "Travail 01 — Exercices sur les boucles\n\nNotions travaillées\n\nboucle for\n\nCODE:\n\nfor\n\nboucle for...of\n\nCODE:\n\nfor...of\n\nboucle for...in\n\nCODE:\n\nfor...in\n\nboucle while\n\nCODE:\n\nwhile\n\nboucle do...while\n\nCODE:\n\ndo...while\n\nbreak et continue\n\nCODE:\n\nbreak\n\nCODE:\n\ncontinue\n\nEXEMPLE DE CODE:\n\nfor (let i = 1; i <= 10; i++) {\n\nconsole.log(i);\n\nCODE:\n\nfor (let i = 1; i <= 10; i++) {\n\nconsole.log(i);",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#travail-01",
+      "title": "Travail 01",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  },
+  {
+    "text": "Travail 02 — Exercices d’approfondissement\n\nExercices demandés\n\nrépéter une phrase plusieurs fois\n\ncalculer la somme d’un tableau\n\ntrouver le plus grand nombre\n\nrechercher une lettre dans une chaîne\n\nEXEMPLE DE CODE:\n\nconst nombres = [3, 7, 12, 5, 9];\n\nlet somme = 0;\n\nfor (let i = 0; i < nombres.length; i++) {\n\nsomme += nombres[i];\n\nconsole.log(\"Somme :\", somme);\n\nCODE:\n\nconst nombres = [3, 7, 12, 5, 9];\n\nlet somme = 0;\n\nfor (let i = 0; i < nombres.length; i++) {\n\nsomme += nombres[i];\n\nconsole.log(\"Somme :\", somme);",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#travail-02",
+      "title": "Travail 02",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  },
+  {
+    "text": "Travail pratique 1 — HTML et CSS\n\nObjectif\n\nCréer une page Web complète en utilisant HTML et CSS, avec mise en forme,\n\nliens, tableau, image de fond, audio et vidéo.\n\nÉléments à intégrer\n\ntitres, paragraphes et mise en page\n\npolices et couleurs\n\ntableau stylisé\n\nliens externes et internes\n\nimage de fond\n\naudio et vidéo",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#tp1",
+      "title": "Tp1",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  },
+  {
+    "text": "Travail pratique 02 — JavaScript\n\nPartie 1 — Connexion\n\npage avec nom d’utilisateur et mot de passe\n\nbouton d’enregistrement\n\nbouton de connexion\n\nsauvegarde avec localStorage\n\nCODE:\n\nlocalStorage\n\nredirection vers une page d’accueil\n\nPartie 2 — Gestion des pays\n\najouter des pays\n\nsupprimer un pays\n\ntrier par population\n\nafficher par continent\n\ncalculer des statistiques\n\nEXEMPLE DE CODE:\n\nlocalStorage.setItem(\"username\", username);\n\nlocalStorage.setItem(\"password\", password);\n\nCODE:\n\nlocalStorage.setItem(\"username\", username);\n\nlocalStorage.setItem(\"password\", password);",
+    "metadata": {
+      "module": "420-112",
+      "source": "https://sofianefaidi-mv.github.io/420-112-creation-sites-web/#tp2",
+      "title": "Tp2",
+      "type": "web",
+      "corpus": "exercices"
+    }
+  }
+]

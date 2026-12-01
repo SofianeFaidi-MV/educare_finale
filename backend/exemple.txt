@@ -1,0 +1,2 @@
+Bonjour, ceci est un exemple de fichier.
+Il contient plusieurs lignes de texte.

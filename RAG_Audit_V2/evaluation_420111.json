@@ -1,0 +1,294 @@
+{
+  "course": "420-111",
+  "corpus_size": 145,
+  "annotation_status": "a_valider",
+  "cases": [
+    {
+      "id": "Q01",
+      "split": "dev",
+      "question": "Qu'est-ce qu'une variable en Java ?",
+      "candidate_document_ids": [
+        20,
+        21
+      ],
+      "relevant_document_ids": [
+        20
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "20": 2,
+        "21": 1
+      },
+      "annotation_note": "Document 20 : définition directe d'une variable. Document 21 : initialisation, erreur de compilation et exercice, pertinence partielle."
+    },
+    {
+      "id": "Q02",
+      "split": "dev",
+      "question": "Comment fonctionne une condition if else en Java ?",
+      "candidate_document_ids": [
+        86,
+        87,
+        88,
+        89
+      ],
+      "relevant_document_ids": [
+        86,
+        87,
+        88
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "86": 2,
+        "87": 2,
+        "88": 2,
+        "89": 1
+      },
+      "annotation_note": "86 : explication du fonctionnement de if/else. 87 : syntaxe, enchaînement et exemples. 88 : résumé directement pertinent et exercices. 89 : exercices d'application principalement."
+    },
+    {
+      "id": "Q03",
+      "split": "test",
+      "question": "À quoi sert une constante en Java ?",
+      "candidate_document_ids": [
+        22,
+        23,
+        24
+      ],
+      "relevant_document_ids": [
+        22,
+        23
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "22": 2,
+        "23": 2,
+        "24": 1
+      },
+      "annotation_note": "22 : définition, utilité, final et conventions. 23 : avantages et prévention des modifications. 24 : exercice d'application, pertinence partielle."
+    },
+    {
+      "id": "Q04",
+      "split": "test",
+      "question": "Quelle différence entre int et double en Java ?",
+      "candidate_document_ids": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "relevant_document_ids": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "33": 2,
+        "34": 2,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 1,
+        "39": 1,
+        "40": 1
+      },
+      "annotation_note": "33-34 : différence entre entiers et flottants. 35 : catégories des types et caractéristiques de int. 36 : caractéristiques de double et précision. 37-38 : récapitulatifs et exercices. 39-40 : exercices de sélection de types, sans comparaison explicite entre int et double."
+    },
+    {
+      "id": "Q05",
+      "split": "test",
+      "question": "Comment comparer deux valeurs en Java ?",
+      "candidate_document_ids": [
+        59,
+        60,
+        61
+      ],
+      "relevant_document_ids": [
+        59,
+        60,
+        61
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "59": 2,
+        "60": 2,
+        "61": 2
+      },
+      "annotation_note": "59 : définition et six opérateurs de comparaison. 60 : comparaison entre types et objets String. 61 : récapitulatif des comparaisons et exercices."
+    },
+    {
+      "id": "Q06",
+      "split": "test",
+      "question": "À quoi sert l'opérateur modulo en Java ?",
+      "candidate_document_ids": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "relevant_document_ids": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "54": 2,
+        "55": 2,
+        "56": 2,
+        "57": 2,
+        "58": 1
+      },
+      "annotation_note": "54 : définition et interprétation mathématique. 55 : exemples numériques, restes négatifs et applications. 56 : parité, cycles et regroupement. 57 : alternance et comportement des restes négatifs. 58 : exercices sans explication autonome. Point de vigilance : distinguer modulo mathématique et opérateur de reste Java pour les valeurs négatives."
+    },
+    {
+      "id": "Q07",
+      "split": "test",
+      "question": "Comment convertir un type en un autre en Java ?",
+      "candidate_document_ids": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "relevant_document_ids": [
+        70,
+        71,
+        72,
+        73,
+        75,
+        76
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "70": 2,
+        "71": 2,
+        "72": 2,
+        "73": 2,
+        "74": 1,
+        "75": 2,
+        "76": 2,
+        "77": 1
+      },
+      "annotation_note": "70-71 : conversions implicites et explicites. 72-73 : casting et exemples de conversion. 74 : exercices de casting. 75-76 : conversion de String en types numériques. 77 : exercices d'application. Points de vigilance : short vers char et perte de précision dans certaines conversions implicites."
+    },
+    {
+      "id": "Q08",
+      "split": "test",
+      "question": "Comment déclarer un tableau en Java ?",
+      "candidate_document_ids": [
+        78,
+        79,
+        80,
+        81
+      ],
+      "relevant_document_ids": [
+        78,
+        79
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "78": 2,
+        "79": 2,
+        "80": 1,
+        "81": 1
+      },
+      "annotation_note": "78 : déclaration et création de tableaux 1D. 79 : initialisation directe et propriétés des tableaux. 80 : exercices de déclaration avec différents types. 81 : exercice de tableau boolean. Point de vigilance : syntaxe Java fragmentée et perte de caractères dans les exemples de code."
+    },
+    {
+      "id": "Q09",
+      "split": "test",
+      "question": "Comment fonctionne switch en Java ?",
+      "candidate_document_ids": [
+        94,
+        95,
+        96,
+        97
+      ],
+      "relevant_document_ids": [
+        94,
+        95,
+        96
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "94": 2,
+        "95": 2,
+        "96": 2,
+        "97": 1
+      },
+      "annotation_note": "94 : principe, syntaxe, case, break et default. 95 : fall-through, default et types compatibles. 96 : synthèse du fonctionnement et avantages. 97 : exercices d'application. Point de vigilance : syntaxe Java fragmentée dans les passages extraits."
+    },
+    {
+      "id": "Q10",
+      "split": "test",
+      "question": "Comment fonctionne une boucle do while en Java ?",
+      "candidate_document_ids": [
+        98,
+        99,
+        100
+      ],
+      "relevant_document_ids": [
+        98,
+        99
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "98": 2,
+        "99": 2,
+        "100": 1
+      },
+      "annotation_note": "98 : principe, structure et exécution au moins une fois. 99 : applications pratiques, condition et boucle infinie. 100 : exercices d'application sans explication autonome. Point de vigilance : syntaxe Java fragmentée dans les exemples extraits."
+    },
+    {
+      "id": "Q11",
+      "split": "test",
+      "question": "Comment parcourir un tableau avec for-each en Java ?",
+      "candidate_document_ids": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "relevant_document_ids": [
+        101,
+        102,
+        103
+      ],
+      "annotation_status": "proposition_a_valider",
+      "relevance_grades": {
+        "101": 2,
+        "102": 2,
+        "103": 2,
+        "104": 1,
+        "105": 1
+      },
+      "annotation_note": "101 : principe, syntaxe et parcours des éléments. 102 : exemples, limites et comparaison avec for classique. 103 : synthèse et applications. 104-105 : exercices sans explication autonome. Points de vigilance : code Java fragmenté et incohérence dans la sortie attendue d'un exercice."
+    },
+    {
+      "id": "Q12",
+      "split": "test",
+      "question": "À quoi sert return dans une méthode Java ?",
+      "candidate_document_ids": [
+        129,
+        130,
+        131,
+        132
+      ],
+      "relevant_document_ids": [],
+      "annotation_status": "non_annote"
+    }
+  ]
+}
