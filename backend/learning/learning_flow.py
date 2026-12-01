@@ -601,42 +601,7 @@ def build_learning_sequence_from_rag(
     return sequence
 
 
-def build_generated_learning_sequence_from_rag(
-    concept_key: str,
-    module_code: str,
-):
-    """Ancien générateur conservé pour une éventuelle version post-pilote."""
-    sequence = build_learning_sequence(
-        concept_key,
-        module_code,
-    )
-
-    if not sequence:
-        return None
-
-    concept_label = get_concept_label(
-        concept_key,
-        module_code,
-    )
-
-    retriever = RagRetriever(
-        RagConfig(
-            module_code=module_code,
-            top_k=6,
-        )
-    )
-
-    hits = retriever.retrieve(
-        f"{concept_label} cours exemples exercices",
-        k=6,
-    )
-
-    context_text = "\n\n".join(
-        hit.get("text", "").strip()
-        for hit in hits[:4]
-        if hit.get("text", "").strip()
-    )
-
+def get_course_profile(module_code: str) -> dict:
     course_profiles = {
         "420-111": {
             "title": "Introduction à la programmation",
@@ -691,7 +656,7 @@ def build_generated_learning_sequence_from_rag(
         },
     }
 
-    course_profile = course_profiles.get(
+    return course_profiles.get(
         module_code,
         {
             "title": module_code,
@@ -703,6 +668,44 @@ def build_generated_learning_sequence_from_rag(
             ),
         },
     )
+
+def build_generated_learning_sequence_from_rag(
+    concept_key: str,
+    module_code: str,
+):
+    """Ancien générateur conservé pour une éventuelle version post-pilote."""
+    sequence = build_learning_sequence(
+        concept_key,
+        module_code,
+    )
+
+    if not sequence:
+        return None
+
+    concept_label = get_concept_label(
+        concept_key,
+        module_code,
+    )
+
+    retriever = RagRetriever(
+        RagConfig(
+            module_code=module_code,
+            top_k=6,
+        )
+    )
+
+    hits = retriever.retrieve(
+        f"{concept_label} cours exemples exercices",
+        k=6,
+    )
+
+    context_text = "\n\n".join(
+        hit.get("text", "").strip()
+        for hit in hits[:4]
+        if hit.get("text", "").strip()
+    )
+
+    course_profile = get_course_profile(module_code)
 
     allowed_languages = ", ".join(
         course_profile["allowed_languages"]
@@ -1068,6 +1071,7 @@ def render_teaching_block_from_rag(
     if not context_text:
         return f"Je n’ai pas trouvé d’explication pour **{concept_label}**."
 
+    course_profile = get_course_profile(module_code)
     prompt = f"""
 Tu es un assistant pédagogique clair et concis.
 
@@ -1081,7 +1085,7 @@ Utilise uniquement ce contenu :
 
 RÈGLES TECHNIQUES DU COURS :
 
-{course_profile['instructions']}
+Respecte les technologies et les conventions du cours décrites dans le contenu fourni.
 
 ÉLÉMENTS À COUVRIR, DANS CET ORDRE :
 
